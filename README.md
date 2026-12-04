@@ -1,6 +1,6 @@
 
 
- <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=75&duration=1500&pause=600&color=FFFF&background=inherit&center=true&vCenter=true&multiline=true&width=1920&height=384&lines=Welcome+to+my+README;I`m+Daniel;Junior+Fullstack+Developer;" alt="Typing SVG" /></a>   
+ <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=75&duration=1500&pause=600&color=FFFF&background=inherit&center=true&vCenter=true&multiline=true&width=1920&height=384&lines=Welcome+to+my+README;I`m+Daniel;Fullstack+Developer;" alt="Typing SVG" /></a>   
 
    <br>
 <p align="center">
@@ -21,32 +21,29 @@
  <br>
 
    ```javascript 
-                                                                                                        \\\\\\\\\\\\\
-                                                                                                        **************\
-                                                                                                       *********\\\\***\
-                                                                                     -----,-|          |C>   // )\\\***|
-//Te contaré un poco de sobre mi...                                                  ,','|          /    || ,'|||***|
-                                                                             ---------,','  |         (,    ||   //***/
-  const Dani = {                                                                     ||    |          \\  ||||//''''|
-    pronouns: "He" | "Him",                                                           ||    |           |||||||     _|
-      code: ["Javascript", "Java", PHP],                                              ||    |______      `````\____/ \
-       askMeAbout: ["web dev", "tech", "app dev", "music",                            ||    |     ,|         _/_____/ \
-       "anime", "one piece!"],                                                        ||  ,'    ,' |        /          |
-       technologies: {                                                                ||,'    ,'   |       |         \  |
-        frontend: ["react ,angular, material ui, tailwind"],                 _________|/    ,'     |      /           | |
-       backEnd: {                                                                _________,'      ,',_____|      |    | |
-      js: ["node"],                                                                       |     ,','      |      |    | |
-     },                                                                                   |   ,','    ____|_____/    /  |
-    databases: ["MySql", "sqlite"],                                                       | ,','  __/ |             /   |
-  },                                                                         ____________|','   ///_/-------------/    |
-                                                                               |===========,'
+                                                                                                        
+                                                                                                    
+//Te contaré un poco de sobre mi...                                                  
+                                                                             
+  const Berbany = {                                                                       
+      code: ["Typescript", "Java", PHP],                                        
+       askMeAbout: ["web dev", "AI", "tech", "app dev", "music",                            
+       "anime", "one piece!"],                                                  
+       technologies: {                                                               
+        frontend: ["react ,angular, material ui, tailwind"],                
+       backEnd: {                                                               
+      js: ["node"],                                                                  
+     },                                                                         
+    databases: ["PostgreSQL", "sqlite"],                                         
+  },                                                                       
+                                                                       
    ```  
 
 <br>
 
-- 💬 Ask me about **React, Angular, Javascript**
+- 💬 Ask me about **Angular & AI**
 
-- 📫 How to reach me **aquilinondongbiang@gmail.com**
+- How to reach me **aquilinondongbiang@gmail.com**
 
 <br>
 <h3 align="left">Connect with me:</h3>
